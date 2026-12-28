@@ -1,5 +1,7 @@
 # writing-checklist · AI 写作自检清单
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Python](https://img.shields.io/badge/python-3.8%2B-3776ab.svg) [![CI](https://github.com/suantea/writing-checklist/actions/workflows/test.yml/badge.svg)](https://github.com/suantea/writing-checklist/actions/workflows/test.yml) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
 > 用 AI 起草、自己改定时，发布前 5 分钟过一遍的检查表 + 一个能跑的「写作体检」脚本。
 > 目标：把读者一眼看穿、自己事后返工的地方提前堵上。
 
