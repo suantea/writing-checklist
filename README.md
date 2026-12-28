@@ -59,3 +59,17 @@ python3 tests/test_check.py
 ---
 
 > 本仓库由 AI 辅助整理，经本人实际写作验证。MIT License，免费使用。
+
+---
+
+## 更多作品
+
+本仓库是 [suantea 作品集](https://suantea.github.io/portfolio/) 的一部分。
+
+- [ai-doc-kit](https://github.com/suantea/ai-doc-kit) · 长文档三层拆解 + PDF 拆页
+- [meeting-minutes-kit](https://github.com/suantea/meeting-minutes-kit) · 会议纪要三层提炼
+- [file-organizer](https://github.com/suantea/file-organizer) · 文件自动归档（可撤销）
+- [ai-tool-guide](https://github.com/suantea/ai-tool-guide) · AI 工具选型对照表
+- [tietie-virus](https://github.com/suantea/tietie-virus) · 防艾科普桌游 + 平衡仿真
+
+> 全部作品免费开源（MIT）。
